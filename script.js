@@ -416,15 +416,17 @@ function buildHomeCollections() {
   }
 
   homeCollectionsSection.classList.remove("hidden");
-  collectionsList.forEach((col, i) => {
+  homeCollectionsTrack.classList.add("reveal");
+
+  collectionsList.forEach((col) => {
     const card = createEditorialCard({
       title: col.name,
       count: col.photos.length,
       coverSrc: col.coverPhoto.src,
       onClick: () => { window.location.hash = "collection/" + encodeURIComponent(col.name); }
     });
-    card.classList.add("reveal");
-    card.style.transitionDelay = `${Math.min(i * 70, 280)}ms`;
+    const img = card.querySelector("img");
+    if (img) img.loading = "eager";
     homeCollectionsTrack.appendChild(card);
   });
 
