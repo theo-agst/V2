@@ -186,7 +186,7 @@
     "collections": ["Tour du Combeynot"]
   },
   {
-    "src": "images/IMG_0289.jpg",
+    "src": "images/IMG_0295.jpg",
     "date": "2026-08-18",
     "title": "",
     "location": "Tête de l'Alpe",
@@ -197,7 +197,7 @@
     "collections": ["Tour du Combeynot"]
   },
   {
-    "src": "images/IMG_0289.jpg",
+    "src": "images/IMG_0316.jpg",
     "date": "2026-08-26",
     "title": "",
     "location": "Mont Chaberton",
@@ -205,6 +205,6 @@
     "featured": true,
     "hero": false,
     "collectionCover": false,
-    "collections": [""]
+    "collections": []
   }
 ]
