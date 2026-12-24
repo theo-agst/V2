@@ -7,7 +7,7 @@
     "specs": "250mm · f/5,6 · ISO400",
     "featured": true,
     "hero": true,
-    "collections": ["Lever de Soleil sur les Ecrins"]
+    "collections": ["Crête du Chardonnet"]
   },
   {
     "src": "images/IMG_8953.jpg",
@@ -18,7 +18,7 @@
     "featured": true,
     "hero": false,
     "collectionCover": true,
-    "collections": ["Lever de Soleil sur les Ecrins"]
+    "collections": ["Crête du Chardonnet"]
   },
   {
     "src": "images/IMG_8936 2.jpg",
@@ -27,7 +27,7 @@
     "location": "Col du Chardonnet",
     "specs": "55mm · f/4,5 · ISO160",
     "featured": true,
-    "collections": ["Lever de Soleil sur les Ecrins"]
+    "collections": ["Crête du Chardonnet"]
   },
   {
     "src": "images/IMG_0517 2.jpg",
@@ -63,7 +63,7 @@
     "location": "Col du Chardonnet",
     "specs": "55mm · f/4,5 · ISO100",
     "featured": false,
-    "collections": ["Lever de Soleil sur les Ecrins"]
+    "collections": ["Crête du Chardonnet"]
   },
   {
     "src": "images/IMG_0221.jpg",
@@ -91,7 +91,7 @@
     "location": "Col du Chardonnet",
     "specs": "55mm · f/4 · ISO250",
     "featured": true,
-    "collections": ["Lever de Soleil sur les Ecrins"]
+    "collections": ["Crête du Chardonnet"]
   },
   {
     "src": "images/IMG_0414 2.jpg",
