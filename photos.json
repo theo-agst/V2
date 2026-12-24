@@ -1,0 +1,173 @@
+[
+  {
+    "src": "images/IMG_8985 2.jpg",
+    "date": "2025-08-07",
+    "title": "Tête de la Cassille, ALT. 3069M",
+    "location": "Col du Chardonnet",
+    "specs": "250mm · f/5,6 · ISO400",
+    "featured": true,
+    "collections": [Lever de Soleil sur les Ecrins]
+  },
+  {
+    "src": "images/IMG_8953.jpg",
+    "date": "2025-08-07",
+    "title": "Les Agneaux, ALT. 3664M",
+    "location": "Col du Chardonnet",
+    "specs": "100mm · f/5,6 · ISO160",
+    "featured": true,
+    "collections": [Lever de Soleil sur les Ecrins]
+  },
+  {
+    "src": "images/IMG_8936 2.jpg",
+    "date": "2025-08-07",
+    "title": "Barre des Écrins, ALT. 4102M",
+    "location": "Col du Chardonnet",
+    "specs": "55mm · f/4,5 · ISO160",
+    "featured": true,
+    "collections": [Lever de Soleil sur les Ecrins]
+  },
+  {
+    "src": "images/IMG_0517 2.jpg",
+    "date": "2026-10-28",
+    "title": "Lune sur le Combeynot",
+    "location": "Briançon",
+    "specs": "250mm · f/10 · ISO200",
+    "featured": true,
+    "collections": []
+  },
+  {
+    "src": "images/IMG_0406 2.jpg",
+    "date": "2026-10-16",
+    "title": "",
+    "location": "Lyon",
+    "specs": "250mm · f/11 · ISO6400",
+    "featured": true,
+    "collections": []
+  },
+  {
+    "src": "images/IMG_0407 2.jpg",
+    "date": "2026-10-16",
+    "title": "",
+    "location": "Lyon",
+    "specs": "250mm · f/11 · ISO6400",
+    "featured": false,
+    "collections": []
+  },
+  {
+    "src": "images/IMG_8948 2.jpg",
+    "date": "2025-08-07",
+    "title": "Les Agneaux et la Barre des Écrins",
+    "location": "Col du Chardonnet",
+    "specs": "55mm · f/4,5 · ISO100",
+    "featured": false,
+    "collections": [Lever de Soleil sur les Ecrins]
+  },
+  {
+    "src": "images/IMG_0221.jpg",
+    "date": "2026-08-12",
+    "title": "Le Bec de l'Homme, ALT. 3454M",
+    "location": "Col du Granon",
+    "specs": "250mm · f/5,6 · ISO1250",
+    "featured": false,
+    "collections": [Éclipse 12/08/26]
+  },
+  {
+    "src": "images/IMG_0236.jpg",
+    "date": "2026-08-12",
+    "title": "La Meije et le Pic Gaspard",
+    "location": "Col du Granon",
+    "specs": "110mm · f/10 · ISO100",
+    "featured": false,
+    "collections": [Éclipse 12/08/26]
+  },
+  {
+    "src": "images/IMG_8899 2.jpg",
+    "date": "2025-08-07",
+    "title": "La Meije, ALT. 3983M",
+    "location": "Col du Chardonnet",
+    "specs": "55mm · f/4 · ISO250",
+    "featured": false,
+    "collections": [Lever de Soleil sur les Ecrins]
+  },
+  {
+    "src": "images/IMG_0414 2.jpg",
+    "date": "2026-10-16",
+    "title": "",
+    "location": "Lyon",
+    "specs": "250mm · f/11 · ISO6400",
+    "featured": false,
+    "collections": []
+  },
+  {
+    "src": "images/IMG_0462 2.jpg",
+    "date": "2026-10-16",
+    "title": "Vallée étroite",
+    "location": "Névache",
+    "specs": "35mm · f/7,1 · ISO100",
+    "featured": false,
+    "collections": []
+  },
+  {
+    "src": "images/IMG_7577 2.jpg",
+    "date": "2025-01-12",
+    "title": "Mont Pelvoux, ALT. 3943M",
+    "location": "Col de Méa",
+    "specs": "100mm · f/11 · ISO100",
+    "featured": false,
+    "collections": []
+  },
+  {
+    "src": "images/IMG_7594.jpg",
+    "date": "2025-01-12",
+    "title": "Clocher de Clouzis, ALT. 3338M",
+    "location": "Col de Méa",
+    "specs": "55mm · f/11 · ISO100",
+    "featured": false,
+    "collections": []
+  },
+  {
+    "src": "images/IMG_9918.jpg",
+    "date": "2026-02-18",
+    "title": "",
+    "location": "Serre Chevalier, @francois.mottet",
+    "specs": "125mm · f/9 · ISO100",
+    "featured": false,
+    "collections": []
+  },
+  {
+    "src": "images/IMG_6630.jpg",
+    "date": "2024-08-21",
+    "title": "",
+    "location": "Col de la Ricelle",
+    "specs": "175mm · f/5,6 · ISO200",
+    "featured": false,
+    "collections": []
+  },
+  {
+    "src": "images/IMG_0277.jpg",
+    "date": "2026-08-18",
+    "title": "Glacier du Casset",
+    "location": "Lac de la Douche",
+    "specs": "55mm · f/4 · ISO800",
+    "featured": false,
+    "collections": [Tour du Combeynot]
+  },
+  {
+    "src": "images/IMG_2068.jpg",
+    "date": "2023-08-05",
+    "title": "",
+    "location": "Portofino",
+    "specs": "55mm · f/11 · ISO160",
+    "featured": false,
+    "collections": []
+  },
+  {
+    "src": "images/IMG_8562.jpg",
+    "date": "2025-07-16",
+    "title": "",
+    "location": "",
+    "specs": "55mm · f/11 · ISO3200",
+    "featured": false,
+    "collections": []
+  }
+]
