@@ -6,6 +6,7 @@
     "location": "Col du Chardonnet",
     "specs": "250mm · f/5,6 · ISO400",
     "featured": true,
+    "hero": true,
     "collections": ["Lever de Soleil sur les Ecrins"]
   },
   {
@@ -15,7 +16,7 @@
     "location": "Col du Chardonnet",
     "specs": "100mm · f/5,6 · ISO160",
     "featured": true,
-    "hero": true,
+    "hero": false,
     "collectionCover": true,
     "collections": ["Lever de Soleil sur les Ecrins"]
   },
@@ -70,7 +71,7 @@
     "title": "Le Bec de l'Homme, ALT. 3454M",
     "location": "Col du Granon",
     "specs": "250mm · f/5,6 · ISO1250",
-    "featured": false,
+    "featured": true,
     "collectionCover": true,
     "collections": ["Éclipse 12/08/26"]
   },
@@ -89,7 +90,7 @@
     "title": "La Meije, ALT. 3983M",
     "location": "Col du Chardonnet",
     "specs": "55mm · f/4 · ISO250",
-    "featured": false,
+    "featured": true,
     "collections": ["Lever de Soleil sur les Ecrins"]
   },
   {
@@ -107,7 +108,7 @@
     "title": "Vallée étroite",
     "location": "Névache",
     "specs": "35mm · f/7,1 · ISO100",
-    "featured": false,
+    "featured": true,
     "collections": []
   },
   {
@@ -116,7 +117,7 @@
     "title": "Mont Pelvoux, ALT. 3943M",
     "location": "Col de Méa",
     "specs": "100mm · f/11 · ISO100",
-    "featured": false,
+    "featured": true,
     "collections": []
   },
   {
@@ -170,7 +171,7 @@
     "title": "",
     "location": "",
     "specs": "55mm · f/11 · ISO3200",
-    "featured": false,
+    "featured": true,
     "collections": []
   }
 ]
