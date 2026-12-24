@@ -173,5 +173,38 @@
     "specs": "55mm · f/11 · ISO3200",
     "featured": true,
     "collections": []
+  },
+  {
+    "src": "images/IMG_0289.jpg",
+    "date": "2026-08-18",
+    "title": "",
+    "location": "Tête de l'Alpe",
+    "specs": "100mm · f/5,6 · ISO125",
+    "featured": false,
+    "hero": false,
+    "collectionCover": false,
+    "collections": ["Tour du Combeynot"]
+  },
+  {
+    "src": "images/IMG_0289.jpg",
+    "date": "2026-08-18",
+    "title": "",
+    "location": "Tête de l'Alpe",
+    "specs": "100mm · f/5,6 · ISO125",
+    "featured": false,
+    "hero": false,
+    "collectionCover": false,
+    "collections": ["Tour du Combeynot"]
+  },
+  {
+    "src": "images/IMG_0289.jpg",
+    "date": "2026-08-26",
+    "title": "",
+    "location": "Mont Chaberton",
+    "specs": "250mm · f/11 · ISO320",
+    "featured": true,
+    "hero": false,
+    "collectionCover": false,
+    "collections": [""]
   }
 ]
