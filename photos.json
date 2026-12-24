@@ -6,7 +6,7 @@
     "location": "Col du Chardonnet",
     "specs": "250mm · f/5,6 · ISO400",
     "featured": true,
-    "collections": [Lever de Soleil sur les Ecrins]
+    "collections": ["Lever de Soleil sur les Ecrins"]
   },
   {
     "src": "images/IMG_8953.jpg",
@@ -17,7 +17,7 @@
     "featured": true,
     "hero": true,
     "collectionCover": true,
-    "collections": [Lever de Soleil sur les Ecrins]
+    "collections": ["Lever de Soleil sur les Ecrins"]
   },
   {
     "src": "images/IMG_8936 2.jpg",
@@ -26,7 +26,7 @@
     "location": "Col du Chardonnet",
     "specs": "55mm · f/4,5 · ISO160",
     "featured": true,
-    "collections": [Lever de Soleil sur les Ecrins]
+    "collections": ["Lever de Soleil sur les Ecrins"]
   },
   {
     "src": "images/IMG_0517 2.jpg",
@@ -62,7 +62,7 @@
     "location": "Col du Chardonnet",
     "specs": "55mm · f/4,5 · ISO100",
     "featured": false,
-    "collections": [Lever de Soleil sur les Ecrins]
+    "collections": ["Lever de Soleil sur les Ecrins"]
   },
   {
     "src": "images/IMG_0221.jpg",
@@ -73,7 +73,7 @@
     "featured": false,
     "hero": true,
     "collectionCover": true,
-    "collections": [Éclipse 12/08/26]
+    "collections": ["Éclipse 12/08/26"]
   },
   {
     "src": "images/IMG_0236.jpg",
@@ -82,7 +82,7 @@
     "location": "Col du Granon",
     "specs": "110mm · f/10 · ISO100",
     "featured": false,
-    "collections": [Éclipse 12/08/26]
+    "collections": ["Éclipse 12/08/26"]
   },
   {
     "src": "images/IMG_8899 2.jpg",
@@ -91,7 +91,7 @@
     "location": "Col du Chardonnet",
     "specs": "55mm · f/4 · ISO250",
     "featured": false,
-    "collections": [Lever de Soleil sur les Ecrins]
+    "collections": ["Lever de Soleil sur les Ecrins"]
   },
   {
     "src": "images/IMG_0414 2.jpg",
@@ -154,7 +154,7 @@
     "location": "Lac de la Douche",
     "specs": "55mm · f/4 · ISO800",
     "featured": false,
-    "collections": [Tour du Combeynot]
+    "collections": ["Tour du Combeynot"]
   },
   {
     "src": "images/IMG_2068.jpg",
